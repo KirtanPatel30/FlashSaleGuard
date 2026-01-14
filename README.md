@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/24622274/README.md)
 Overview
 FlashSaleGuard is a backend system designed to prevent overselling during high-traffic flash sales (e.g., Prime Day, Lightning Deals).
 It separates inventory reservation from order confirmation to ensure correctness under extreme concurrency.
